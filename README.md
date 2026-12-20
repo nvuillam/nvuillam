@@ -53,6 +53,7 @@ I created and still maintain several open-source projects:
 | [npm-groovy-lint](#npm-groovy-lint) | Groovy linter, formatter and auto-fixer | [![Downloads/week](https://img.shields.io/npm/dw/npm-groovy-lint.svg)](https://npmjs.org/package/npm-groovy-lint) |
 | [vscode-groovy-lint](#vscode-groovy-lint) | VS Code extension wrapping `npm-groovy-lint` | [![Open VSX Downloads](https://img.shields.io/open-vsx/dt/NicolasVuillamy/vscode-groovy-lint?label=installs)](https://open-vsx.org/extension/NicolasVuillamy/vscode-groovy-lint) |
 | [java-caller](#java-caller) | Library to deliver and execute Java apps from Node/npm | [![Downloads/week](https://img.shields.io/npm/dw/java-caller.svg)](https://www.npmjs.com/package/java-caller) |
+| [njre](#njre) | Library to install and use a Java runtime (JRE or JDK) from Node/npm | [![Downloads/week](https://img.shields.io/npm/dw/njre.svg)](https://www.npmjs.com/package/njre) |
 | [node-sarif-builder](#node-sarif-builder) | Module to build SARIF logs in JavaScript/TypeScript apps | [![Downloads/week](https://img.shields.io/npm/dw/node-sarif-builder.svg)](https://npmjs.org/package/node-sarif-builder) |
 | [markdown-table-formatter](#markdown-table-formatter) | Utility to automatically format markdown tables | [![Downloads/week](https://img.shields.io/npm/dw/markdown-table-formatter.svg)](https://npmjs.org/package/markdown-table-formatter) |
 | [github-dependents-info](#github-dependents-info) | Collect info about repo dependents; outputs JSON, markdown and badge | [![PyPI - Downloads](https://img.shields.io/pypi/dm/github-dependents-info)](https://pypi.org/project/github-dependents-info/) |
@@ -166,6 +167,21 @@ Groovy linter, formatter and auto-fixer
 Library to easily deliver and execute java applications using node/npm
 
 - Repository: <https://github.com/nvuillam/node-java-caller/>
+
+---
+
+### [njre](https://github.com/nvuillam/njre)
+
+[![Version](https://img.shields.io/npm/v/njre.svg)](https://www.npmjs.com/package/njre)
+[![Downloads/week](https://img.shields.io/npm/dw/njre.svg)](https://npmjs.org/package/njre)
+[![Downloads/total](https://img.shields.io/npm/dt/njre.svg)](https://npmjs.org/package/njre)
+[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=1033&color=informational&logo=slickpic)](https://github.com/nvuillam/njre/blob/main/docs/github-dependents-info.md)
+[![Mega-Linter](https://github.com/nvuillam/njre/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/nvuillam/njre/actions/workflows/mega-linter.yml?query=branch%3Amain)
+[![GitHub stars](https://img.shields.io/github/stars/nvuillam/njre?label=stars&cacheSeconds=3600)](https://github.com/nvuillam/njre/stargazers/)
+
+Library to easily install and use a Java runtime (JRE or JDK) from a Node application, used by [java-caller](#java-caller)
+
+- Repository: <https://github.com/nvuillam/njre>
 
 ---
 
