@@ -32,7 +32,7 @@ You can follow and contact me on:
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/@nicolasvuillamy)
 [![Stack Exchange](https://img.shields.io/badge/StackExchange-%23ffffff.svg?style=for-the-badge&logo=StackExchange)](https://stackexchange.com/users/8652527)
 
-To support my open-source work, you can **star my repositorie**s, **follow me on github** or even [**sponsor me**](https://github.com/sponsors/nvuillam) :)
+To support my open-source work, you can **star my repositories**, **follow me on github** or even [**sponsor me**](https://github.com/sponsors/nvuillam) :)
 
 [![GitHub Sponsors](https://img.shields.io/github/sponsors/nvuillam?label=Sponsor%20me&logo=githubsponsors&color=EA4AAA)](https://github.com/sponsors/nvuillam)
 [![GitHub followers](https://img.shields.io/github/followers/nvuillam?label=Follow&style=social)](https://github.com/nvuillam)
