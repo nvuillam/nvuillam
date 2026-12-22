@@ -18,7 +18,7 @@
 - [**Open-Sourcerer**](#open-source-projects) during nights and week-ends (and also sometimes during the day thanks to Cloudity's [sfdx-hardis initiative](https://sfdx-hardis.cloudity.com/) !)
 - Sometimes [**Writer on Medium, SalesforceDevOps.net and paper press**](#latest-articles)
 - Sometimes [**Speaker in conferences**](#speaker-activities)
-- Sometimes participant to [**Webinars & Podcasts**](#webinars---podcasts)
+- Sometimes participant to [**Webinars & Podcasts**](#webinars--podcasts)
 
 > I love to teach what I know and to learn what I don't know :)
 
@@ -281,7 +281,7 @@ Valencia, Spain - March 27, 2026
 
 ---
 
-#### [Polish Dreamin '26](https://coffeeforce.pl/dreamin/speaker/nicolas-vuillamy/)
+#### [Polish Dreamin '26](https://dreamin.coffeeforce.pl/)
 
 Refresh your full sandboxes without needing to reconfigure everything
 
@@ -311,11 +311,11 @@ London, UK - November 20, 2025
 
 ---
 
-#### London's Calling (2025)
+#### [London's Calling (2025)](https://www.londonscalling.net/speakers/nicolas-vuillamy/)
 
 Auto-generate your SF project Documentation site with open-source and Agentforce
 
-London, UK - January 6, 2025
+London, UK - June 6, 2025
 
 ![image](https://github.com/user-attachments/assets/9b99120c-b660-4f67-b734-793148ac9d00)
 
@@ -323,7 +323,7 @@ London, UK - January 6, 2025
 
 #### Czech Dreamin (2025)
 
-Auto-generate your SF project Documentation site with open-source and Agentfforce - with [Mariia Pyvovarchuk](https://www.linkedin.com/in/mpyvo/)
+Auto-generate your SF project Documentation site with open-source and Agentforce - with [Mariia Pyvovarchuk](https://www.linkedin.com/in/mpyvo/)
 
 Prague, Czechia - May 30, 2025
 
@@ -331,11 +331,19 @@ Prague, Czechia - May 30, 2025
 
 ---
 
+#### Salesforce Trailblazer Berlin Developer Group
+
+[Easy and Complete Salesforce CI/CD with SFDX-Hardis & Open Source](https://trailblazercommunitygroups.com/events/details/salesforce-salesforce-developer-group-berlin-germany-presents-easy-and-complete-salesforce-cicd-with-sfdx-hardis-amp-open-source)
+
+Online - March 31, 2025
+
+---
+
 #### Salesforce Trailblazer Lyon Admin Group
 
-[Techs for Admins: Afterwork Salesforce Inspector Reloaded & sfdx-hardis](https://trailblazercommunitygroups.com/events/details/salesforce-salesforce-admin-group-lyon-france-presents-afterwork-salesforce-inspector-reloaded-et-sfdx-hardis-avec-cloudity/) - with Thomas Prouvot
+[Techs for Admins: Afterwork Salesforce Inspector Reloaded & sfdx-hardis](https://web.archive.org/web/20250825173623/https://trailblazercommunitygroups.com/events/details/salesforce-salesforce-admin-group-lyon-france-presents-afterwork-salesforce-inspector-reloaded-et-sfdx-hardis-avec-cloudity/) - with Thomas Prouvot
 
-Lyon, France
+Lyon, France - February 18, 2025
 
 ![image](https://github.com/user-attachments/assets/90621fe0-6527-4a34-8a0b-c14bd6d21cbd)
 
@@ -363,7 +371,7 @@ Berlin, Germany
 
 #### [Polish Dreamin '24](https://coffeeforce.pl/dreamin/)
 
-[Easy and complete Salesforce CI/CD with open-source only !](https://coffeeforce.pl/dreamin/speaker/nicolas-vuillamy/) - with Wojciech Suwiński
+[Easy and complete Salesforce CI/CD with open-source only !](https://web.archive.org/web/20240522230758/https://coffeeforce.pl/dreamin/speaker/nicolas-vuillamy/) - with Wojciech Suwiński
 
 Wroclaw, Poland
 
@@ -391,7 +399,7 @@ Paris, France - February 3, 2023
 
 ---
 
-#### [DevCon #20](https://www.programmez.com/page-devcon/devcon-20-100-securite-qualite-du-code)
+#### [DevCon #20](https://web.archive.org/web/20260905180132/https://www.programmez.com/page-devcon/devcon-20-100-securite-qualite-du-code)
 
 100% Sécurité et qualité du code (FR) - at [ESGI School](https://www.esgi.fr/)
 
