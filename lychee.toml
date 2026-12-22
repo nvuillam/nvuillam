@@ -1,0 +1,14 @@
+# Addresses that answer with an error to robots, but work in a browser.
+# Every other link is checked: keep this list as short as possible.
+exclude = [
+  # 403 to robots
+  '^https://(www\.)?npmjs\.(com|org)/',
+  '^https://developer\.salesforce\.com/',
+  '^https://frenchtouchdreamin\.com/',
+  '^https://salesforceway\.com/',
+  '^https://nicolas\.vuillamy\.fr/',
+  # 999 to robots
+  '^https://(www\.)?linkedin\.com/',
+  # 404 to visitors who are not logged in to GitHub
+  '^https://github\.com/[^/]+/[^/]+/stargazers/?$',
+]

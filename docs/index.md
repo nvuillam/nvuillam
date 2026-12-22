@@ -2,15 +2,15 @@
 
 <img width="1400" height="350" alt="image" src="https://github.com/user-attachments/assets/1ca23394-9005-4653-a275-afbc567f0ca0" />
 
-  * [Who am I](#who-am-i)
-  * [Open-source projects](#open-source-projects)
-  * [Speaker activities](#speaker-activities)
-    * [Agenda](#agenda)
-    * [Past Events](#past-events)
-  * [Webinars & Podcasts](#webinars--podcasts)
-  * [Latest articles](#latest-articles)
-  * [Other media](#other-media)
-  * [Some stats](#some-stats)
+* [Who am I](#who-am-i)
+* [Open-source projects](#open-source-projects)
+* [Speaker activities](#speaker-activities)
+  * [Agenda](#agenda)
+  * [Past Events](#past-events)
+* [Webinars & Podcasts](#webinars--podcasts)
+* [Latest articles](#latest-articles)
+* [Other media](#other-media)
+* [Some stats](#some-stats)
 
 ## Who am I
 
@@ -18,7 +18,7 @@
 - [**Open-Sourcerer**](#open-source-projects) during nights and week-ends (and also sometimes during the day thanks to Cloudity's [sfdx-hardis initiative](https://sfdx-hardis.cloudity.com/) !)
 - Sometimes [**Writer on Medium, SalesforceDevOps.net and paper press**](#latest-articles)
 - Sometimes [**Speaker in conferences**](#speaker-activities)
-- Sometimes participant to [**Webinars & Podcasts**](#webinars---podcasts)
+- Sometimes participant to [**Webinars & Podcasts**](#webinars--podcasts)
 
 > I love to teach what I know and to learn what I don't know :)
 
@@ -32,7 +32,7 @@ You can follow and contact me on:
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/@nicolasvuillamy)
 [![Stack Exchange](https://img.shields.io/badge/StackExchange-%23ffffff.svg?style=for-the-badge&logo=StackExchange)](https://stackexchange.com/users/8652527)
 
-To support my open-source work, you can **star my repositorie**s, **follow me on github** or even [**sponsor me**](https://github.com/sponsors/nvuillam) :)
+To support my open-source work, you can **star my repositories**, **follow me on github** or even [**sponsor me**](https://github.com/sponsors/nvuillam) :)
 
 [![GitHub Sponsors](https://img.shields.io/github/sponsors/nvuillam?label=Sponsor%20me&logo=githubsponsors&color=EA4AAA)](https://github.com/sponsors/nvuillam)
 [![GitHub followers](https://img.shields.io/github/followers/nvuillam?label=Follow&style=social)](https://github.com/nvuillam)
@@ -45,18 +45,18 @@ To support my open-source work, you can **star my repositorie**s, **follow me on
 
 I created and still maintain several open-source projects:
 
-| Project | Description | Stats |
-| --- | --- | --- |
-| [MegaLinter](#megalinter) | Open-source CI/CD linter to ensure code consistency across projects | [![GitHub stars](https://img.shields.io/github/stars/megalinter/megalinter?cacheSeconds=3600)](https://github.com/megalinter/megalinter/stargazers/) |
-| [sfdx-hardis](#sfdx-hardis) | Salesforce DX plugin with many productivity commands | [![Downloads/week](https://img.shields.io/npm/dw/sfdx-hardis.svg)](https://npmjs.org/package/sfdx-hardis) |
-| [vscode-sfdx-hardis](#vscode-sfdx-hardis) | VS Code extension embedding `sfdx-hardis` for GUI workflows | [![Open VSX Downloads](https://img.shields.io/open-vsx/dt/NicolasVuillamy/vscode-sfdx-hardis?label=installs)](https://open-vsx.org/extension/NicolasVuillamy/vscode-sfdx-hardis) |
-| [npm-groovy-lint](#npm-groovy-lint) | Groovy linter, formatter and auto-fixer | [![Downloads/week](https://img.shields.io/npm/dw/npm-groovy-lint.svg)](https://npmjs.org/package/npm-groovy-lint) |
-| [vscode-groovy-lint](#vscode-groovy-lint) | VS Code extension wrapping `npm-groovy-lint` | [![Open VSX Downloads](https://img.shields.io/open-vsx/dt/NicolasVuillamy/vscode-groovy-lint?label=installs)](https://open-vsx.org/extension/NicolasVuillamy/vscode-groovy-lint) |
-| [java-caller](#java-caller) | Library to deliver and execute Java apps from Node/npm | [![Downloads/week](https://img.shields.io/npm/dw/java-caller.svg)](https://www.npmjs.com/package/java-caller) |
-| [njre](#njre) | Library to install and use a Java runtime (JRE or JDK) from Node/npm | [![Downloads/week](https://img.shields.io/npm/dw/njre.svg)](https://www.npmjs.com/package/njre) |
-| [node-sarif-builder](#node-sarif-builder) | Module to build SARIF logs in JavaScript/TypeScript apps | [![Downloads/week](https://img.shields.io/npm/dw/node-sarif-builder.svg)](https://npmjs.org/package/node-sarif-builder) |
-| [markdown-table-formatter](#markdown-table-formatter) | Utility to automatically format markdown tables | [![Downloads/week](https://img.shields.io/npm/dw/markdown-table-formatter.svg)](https://npmjs.org/package/markdown-table-formatter) |
-| [github-dependents-info](#github-dependents-info) | Collect info about repo dependents; outputs JSON, markdown and badge | [![PyPI - Downloads](https://img.shields.io/pypi/dm/github-dependents-info)](https://pypi.org/project/github-dependents-info/) |
+| Project                                               | Description                                                          | Stats                                                                                                                                                                            |
+|-------------------------------------------------------|----------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [MegaLinter](#megalinter)                             | Open-source CI/CD linter to ensure code consistency across projects  | [![GitHub stars](https://img.shields.io/github/stars/megalinter/megalinter?cacheSeconds=3600)](https://github.com/megalinter/megalinter/stargazers/)                             |
+| [sfdx-hardis](#sfdx-hardis)                           | Salesforce DX plugin with many productivity commands                 | [![Downloads/week](https://img.shields.io/npm/dw/sfdx-hardis.svg)](https://npmjs.org/package/sfdx-hardis)                                                                        |
+| [vscode-sfdx-hardis](#vscode-sfdx-hardis)             | VS Code extension embedding `sfdx-hardis` for GUI workflows          | [![Open VSX Downloads](https://img.shields.io/open-vsx/dt/NicolasVuillamy/vscode-sfdx-hardis?label=installs)](https://open-vsx.org/extension/NicolasVuillamy/vscode-sfdx-hardis) |
+| [npm-groovy-lint](#npm-groovy-lint)                   | Groovy linter, formatter and auto-fixer                              | [![Downloads/week](https://img.shields.io/npm/dw/npm-groovy-lint.svg)](https://npmjs.org/package/npm-groovy-lint)                                                                |
+| [vscode-groovy-lint](#vscode-groovy-lint)             | VS Code extension wrapping `npm-groovy-lint`                         | [![Open VSX Downloads](https://img.shields.io/open-vsx/dt/NicolasVuillamy/vscode-groovy-lint?label=installs)](https://open-vsx.org/extension/NicolasVuillamy/vscode-groovy-lint) |
+| [java-caller](#java-caller)                           | Library to deliver and execute Java apps from Node/npm               | [![Downloads/week](https://img.shields.io/npm/dw/java-caller.svg)](https://www.npmjs.com/package/java-caller)                                                                    |
+| [njre](#njre)                                         | Library to install and use a Java runtime (JRE or JDK) from Node/npm | [![Downloads/week](https://img.shields.io/npm/dw/njre.svg)](https://www.npmjs.com/package/njre)                                                                                  |
+| [node-sarif-builder](#node-sarif-builder)             | Module to build SARIF logs in JavaScript/TypeScript apps             | [![Downloads/week](https://img.shields.io/npm/dw/node-sarif-builder.svg)](https://npmjs.org/package/node-sarif-builder)                                                          |
+| [markdown-table-formatter](#markdown-table-formatter) | Utility to automatically format markdown tables                      | [![Downloads/week](https://img.shields.io/npm/dw/markdown-table-formatter.svg)](https://npmjs.org/package/markdown-table-formatter)                                              |
+| [github-dependents-info](#github-dependents-info)     | Collect info about repo dependents; outputs JSON, markdown and badge | [![PyPI - Downloads](https://img.shields.io/pypi/dm/github-dependents-info)](https://pypi.org/project/github-dependents-info/)                                                   |
 
 I also contribute to many others :)
 
@@ -79,7 +79,7 @@ MegaLinter is an **Open-Source** tool for **CI/CD workflows** that analyzes the 
 Supporting [**66** languages](https://megalinter.io/latest/supported-linters/#languages), [**22** formats](https://megalinter.io/latest/supported-linters/#formats), [**20** tooling formats](https://megalinter.io/latest/supported-linters/#tooling-formats) and **ready to use out of the box**, as a GitHub action or any CI system **highly configurable** and **free for all uses**.
 
 - Online documentation: <https://megalinter.io/>
-- Repository: https://github.com/oxsecurity/megalinter
+- Repository: <https://github.com/oxsecurity/megalinter>
 
 ---
 
@@ -101,7 +101,7 @@ Salesforce DX plugin with lots of useful commands allowing to:
 - [Define a complete CI/CD Pipeline for your Salesforce project](https://sfdx-hardis.cloudity.com/salesforce-ci-cd-home/)
 - [Backup Metadatas and monitor any Salesforce org](https://sfdx-hardis.cloudity.com/salesforce-monitoring-home/)
 
-References: 
+References:
 
 - Online documentation: <https://hardisgroupcom.github.io/sfdx-hardis/>
 - Repository: <https://github.com/hardisgroupcom/sfdx-hardis>
@@ -196,7 +196,7 @@ Library to easily install and use a Java runtime (JRE or JDK) from a Node applic
 
 Module to easily build SARIF logs within a javascript / typescript application
 
-- Repository: https://github.com/nvuillam/node-sarif-builder
+- Repository: <https://github.com/nvuillam/node-sarif-builder>
 
 ---
 
@@ -213,7 +213,7 @@ Module to easily build SARIF logs within a javascript / typescript application
 
 Utility to automatically format markdown tables in files
 
-- Repository: https://github.com/nvuillam/markdown-table-formatter
+- Repository: <https://github.com/nvuillam/markdown-table-formatter>
 
 ---
 
@@ -229,7 +229,7 @@ Utility to automatically format markdown tables in files
 
 Collect information about dependencies between a github repo and other repositories. Results available in JSON, markdown and badge
 
-- Repository: https://github.com/nvuillam/github-dependents-info/
+- Repository: <https://github.com/nvuillam/github-dependents-info/>
 
 ---
 
@@ -281,7 +281,7 @@ Valencia, Spain - March 27, 2026
 
 ---
 
-#### [Polish Dreamin '26](https://coffeeforce.pl/dreamin/speaker/nicolas-vuillamy/)
+#### [Polish Dreamin '26](https://dreamin.coffeeforce.pl/)
 
 Refresh your full sandboxes without needing to reconfigure everything
 
@@ -311,11 +311,11 @@ London, UK - November 20, 2025
 
 ---
 
-#### London's Calling (2025)
+#### [London's Calling (2025)](https://www.londonscalling.net/speakers/nicolas-vuillamy/)
 
 Auto-generate your SF project Documentation site with open-source and Agentforce
 
-London, UK - January 6, 2025
+London, UK - June 6, 2025
 
 ![image](https://github.com/user-attachments/assets/9b99120c-b660-4f67-b734-793148ac9d00)
 
@@ -323,7 +323,7 @@ London, UK - January 6, 2025
 
 #### Czech Dreamin (2025)
 
-Auto-generate your SF project Documentation site with open-source and Agentfforce - with [Mariia Pyvovarchuk](https://www.linkedin.com/in/mpyvo/)
+Auto-generate your SF project Documentation site with open-source and Agentforce - with [Mariia Pyvovarchuk](https://www.linkedin.com/in/mpyvo/)
 
 Prague, Czechia - May 30, 2025
 
@@ -331,11 +331,19 @@ Prague, Czechia - May 30, 2025
 
 ---
 
+#### Salesforce Trailblazer Berlin Developer Group
+
+[Easy and Complete Salesforce CI/CD with SFDX-Hardis & Open Source](https://trailblazercommunitygroups.com/events/details/salesforce-salesforce-developer-group-berlin-germany-presents-easy-and-complete-salesforce-cicd-with-sfdx-hardis-amp-open-source)
+
+Online - March 31, 2025
+
+---
+
 #### Salesforce Trailblazer Lyon Admin Group
 
-[Techs for Admins: Afterwork Salesforce Inspector Reloaded & sfdx-hardis](https://trailblazercommunitygroups.com/events/details/salesforce-salesforce-admin-group-lyon-france-presents-afterwork-salesforce-inspector-reloaded-et-sfdx-hardis-avec-cloudity/) - with Thomas Prouvot
+[Techs for Admins: Afterwork Salesforce Inspector Reloaded & sfdx-hardis](https://web.archive.org/web/20250825173623/https://trailblazercommunitygroups.com/events/details/salesforce-salesforce-admin-group-lyon-france-presents-afterwork-salesforce-inspector-reloaded-et-sfdx-hardis-avec-cloudity/) - with Thomas Prouvot
 
-Lyon, France
+Lyon, France - February 18, 2025
 
 ![image](https://github.com/user-attachments/assets/90621fe0-6527-4a34-8a0b-c14bd6d21cbd)
 
@@ -363,7 +371,7 @@ Berlin, Germany
 
 #### [Polish Dreamin '24](https://coffeeforce.pl/dreamin/)
 
-[Easy and complete Salesforce CI/CD with open-source only !](https://coffeeforce.pl/dreamin/speaker/nicolas-vuillamy/) - with Wojciech Suwiński
+[Easy and complete Salesforce CI/CD with open-source only !](https://web.archive.org/web/20240522230758/https://coffeeforce.pl/dreamin/speaker/nicolas-vuillamy/) - with Wojciech Suwiński
 
 Wroclaw, Poland
 
@@ -391,7 +399,7 @@ Paris, France - February 3, 2023
 
 ---
 
-#### [DevCon #20](https://www.programmez.com/page-devcon/devcon-20-100-securite-qualite-du-code)
+#### [DevCon #20](https://web.archive.org/web/20260905180132/https://www.programmez.com/page-devcon/devcon-20-100-securite-qualite-du-code)
 
 100% Sécurité et qualité du code (FR) - at [ESGI School](https://www.esgi.fr/)
 
@@ -508,7 +516,7 @@ Paris, France
 
 _(paper, in [Programmez Magazine (FR)](https://www.programmez.com/))_
 
-[![image](https://github.com/nvuillam/nvuillam/assets/17500430/9c280b00-a3bd-4417-9c0c-f1605c22fa8b)](https://www.programmez.com/magazine/article/megalinter-votre-meilleur-allie-pour-du-code-clean-et-securise) 
+[![image](https://github.com/nvuillam/nvuillam/assets/17500430/9c280b00-a3bd-4417-9c0c-f1605c22fa8b)](https://www.programmez.com/magazine/article/megalinter-votre-meilleur-allie-pour-du-code-clean-et-securise)
 
 _(paper, in [Programmez Magazine (FR)](https://www.programmez.com/))_
 
@@ -517,7 +525,7 @@ _(paper, in [Programmez Magazine (FR)](https://www.programmez.com/))_
 <a target="_blank" href="https://github-readme-medium-recent-article.vercel.app/medium/@nicolasvuillamy/0"><img src="https://github-readme-medium-recent-article.vercel.app/medium/@nicolasvuillamy/0" alt="Recent Article 0">
   
 <a target="_blank" href="https://github-readme-medium-recent-article.vercel.app/medium/@nicolasvuillamy/1"><img src="https://github-readme-medium-recent-article.vercel.app/medium/@nicolasvuillamy/1" alt="Recent Article 1">
-    
+
 <a target="_blank" href="https://github-readme-medium-recent-article.vercel.app/medium/@nicolasvuillamy/2"><img src="https://github-readme-medium-recent-article.vercel.app/medium/@nicolasvuillamy/2" alt="Recent Article 2">
   
 <a target="_blank" href="https://github-readme-medium-recent-article.vercel.app/medium/@nicolasvuillamy/3"><img src="https://github-readme-medium-recent-article.vercel.app/medium/@nicolasvuillamy/3" alt="Recent Article 3">
