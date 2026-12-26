@@ -1,4 +1,3 @@
-/* stylelint-disable SelectorFormat */
 .megalinter-banner {
   height: 50px;
   max-height: 150px;
@@ -14,6 +13,7 @@
   max-width: 32px;
 }
 
+/* stylelint-disable-next-line selector-class-pattern -- class name of the Material theme */
 .md-typeset__table {
   min-width: 100%;
 }
