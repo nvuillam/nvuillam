@@ -71,7 +71,7 @@ I also contribute to many others :)
 [![Downloads/week](https://img.shields.io/npm/dw/mega-linter-runner.svg)](https://npmjs.org/package/mega-linter-runner)
 [![GitHub stars](https://img.shields.io/github/stars/megalinter/megalinter?cacheSeconds=3600)](https://github.com/megalinter/megalinter/stargazers/)
 [![GitHub contributors](https://img.shields.io/github/contributors/oxsecurity/megalinter.svg)](https://gitHub.com/oxsecurity/megalinter/graphs/contributors/)
-[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=6541&color=informational&logo=slickpic)](https://github.com/oxsecurity/megalinter/blob/main/docs/used-by-stats.md)
+[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=6592&color=informational&logo=slickpic)](https://github.com/oxsecurity/megalinter/blob/main/docs/used-by-stats.md)
 [![MegaLinter](https://github.com/oxsecurity/megalinter/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/oxsecurity/megalinter/actions/workflows/mega-linter.yml?query=branch%3Amain)
 
 MegaLinter is an **Open-Source** tool for **CI/CD workflows** that analyzes the **consistency of your code**, **IAC**, **configuration**, and **scripts** in your repository sources, to **ensure all your projects sources are clean and formatted** whatever IDE/toolbox is used by their developers, powered by [**OX Security**](https://www.ox.security/?ref=megalinter).
